@@ -1,0 +1,3 @@
+#flatpak override --user   --filesystem=~/.config/mpv   --filesystem=~/.local/state/mpv --filesystem=/tmp/   io.mpv.Mpv
+
+flatpak run io.mpv.Mpv --config-dir="$HOME/.config/mpv" --load-scripts=yes  --profile=fast   --hwdec=no   --vd=lavc:libdav1d   --vd-lavc-threads=7   --vd-queue-enable=yes   --vd-queue-max-bytes=4096MiB   --vd-queue-max-samples=1200   --vd-queue-max-secs=60   --vo=gpu-next   --gpu-api=vulkan   --vd-lavc-film-grain=gpu "$@"

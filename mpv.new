@@ -1,0 +1,3 @@
+#flatpak run mpv "$@"
+flatpak run io.mpv.Mpv "$@"
+
